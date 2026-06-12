@@ -37,12 +37,6 @@ const routes = [
     meta: { title: '登录' },
   },
   {
-    path: '/register',
-    name: 'Register',
-    component: () => import('../views/RegisterPage.vue'),
-    meta: { title: '注册' },
-  },
-  {
     path: '/novel/:id',
     name: 'NovelDetail',
     component: () => import('../views/NovelDetailPage.vue'),
